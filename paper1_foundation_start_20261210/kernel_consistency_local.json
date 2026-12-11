@@ -1,0 +1,607 @@
+{
+  "title": "Illustrative exterior consistency checks for the supplied finite-cuboid kernel",
+  "generated_utc": "2026-12-10T23:49:10.947828+00:00",
+  "source_module": "C:\\Users\\henry\\anaconda3\\envs\\vrugt\\Avant\\Avant_multi_station\\paper1_foundation_start_20261210\\mechanical_checks\\multi_station_strain.py",
+  "source_sha256": "15a478e9c7527ce5bbb1748d69a24b9ad86d3a51df4e7bbeda20cc9890b66974",
+  "python": "3.9.21",
+  "numpy": "2.0.2",
+  "scope": "Internal mathematical consistency at declared exterior receivers; not independent PDE verification, COMSOL agreement, field validation, interior response, or an active AVANT repository audit.",
+  "provenance": "The selected module is the isolated transcription of the user's pasted expressions, retained unchanged. The original V0 routine is present but unused by these checks.",
+  "geometry_m": {
+    "a": 120.0,
+    "b": 240.0,
+    "c": 5.0,
+    "h": 520.0
+  },
+  "material": {
+    "E_pa": 2000000000.0,
+    "nu": 0.25,
+    "alpha": 0.8,
+    "pressure_change_pa": 1000000.0
+  },
+  "receiver_coordinates_m": {
+    "surface_above": [
+      83.0,
+      -71.0,
+      0.0
+    ],
+    "shallow_above": [
+      83.0,
+      -71.0,
+      30.0
+    ],
+    "lateral_at_reservoir_depth": [
+      367.0,
+      89.0,
+      517.0
+    ],
+    "outside_near_corner": [
+      -126.3,
+      247.8,
+      531.2
+    ]
+  },
+  "conventions": "Depth is positive downward; source depth h and receiver depth z refer to the original free surface; strain is dimensionless tensor strain; pressure is a perturbation.",
+  "tolerances": {
+    "tiling_relative_frobenius": 1e-08,
+    "best_fd_relative_frobenius": 2e-06,
+    "surface_traction_relative_to_local_stress": 1e-10
+  },
+  "tolerance_note": "Numerical consistency thresholds chosen for these smooth test cases, not field-accuracy or sensor-noise acceptance thresholds. The complete FD step sweep is reported because truncation and cancellation errors compete.",
+  "uniform_tiling": [
+    {
+      "receiver": "surface_above",
+      "splits": [
+        1,
+        1,
+        1
+      ],
+      "reference_frobenius_strain": 7.314334709235541e-07,
+      "absolute_frobenius_strain": 0.0,
+      "max_absolute_component_nanostrain": 0.0,
+      "relative_frobenius": 0.0,
+      "passed": true
+    },
+    {
+      "receiver": "surface_above",
+      "splits": [
+        2,
+        2,
+        1
+      ],
+      "reference_frobenius_strain": 7.314334709235541e-07,
+      "absolute_frobenius_strain": 6.013526164795006e-20,
+      "max_absolute_component_nanostrain": 5.7492361294885636e-11,
+      "relative_frobenius": 8.221562731060075e-14,
+      "passed": true
+    },
+    {
+      "receiver": "surface_above",
+      "splits": [
+        4,
+        4,
+        1
+      ],
+      "reference_frobenius_strain": 7.314334709235541e-07,
+      "absolute_frobenius_strain": 1.0652831819549943e-19,
+      "max_absolute_component_nanostrain": 7.068092898143111e-11,
+      "relative_frobenius": 1.4564320943774974e-13,
+      "passed": true
+    },
+    {
+      "receiver": "surface_above",
+      "splits": [
+        8,
+        8,
+        1
+      ],
+      "reference_frobenius_strain": 7.314334709235541e-07,
+      "absolute_frobenius_strain": 4.510809360215633e-20,
+      "max_absolute_component_nanostrain": 2.6516101715999855e-11,
+      "relative_frobenius": 6.16708086180415e-14,
+      "passed": true
+    },
+    {
+      "receiver": "surface_above",
+      "splits": [
+        4,
+        4,
+        2
+      ],
+      "reference_frobenius_strain": 7.314334709235541e-07,
+      "absolute_frobenius_strain": 7.183461980704053e-20,
+      "max_absolute_component_nanostrain": 4.8492636230308694e-11,
+      "relative_frobenius": 9.821073640004142e-14,
+      "passed": true
+    },
+    {
+      "receiver": "surface_above",
+      "splits": [
+        4,
+        4,
+        4
+      ],
+      "reference_frobenius_strain": 7.314334709235541e-07,
+      "absolute_frobenius_strain": 2.0052816214044433e-19,
+      "max_absolute_component_nanostrain": 1.4136847540776264e-10,
+      "relative_frobenius": 2.7415776022287415e-13,
+      "passed": true
+    },
+    {
+      "receiver": "shallow_above",
+      "splits": [
+        1,
+        1,
+        1
+      ],
+      "reference_frobenius_strain": 6.583571088442309e-07,
+      "absolute_frobenius_strain": 0.0,
+      "max_absolute_component_nanostrain": 0.0,
+      "relative_frobenius": 0.0,
+      "passed": true
+    },
+    {
+      "receiver": "shallow_above",
+      "splits": [
+        2,
+        2,
+        1
+      ],
+      "reference_frobenius_strain": 6.583571088442309e-07,
+      "absolute_frobenius_strain": 4.1809232643800775e-20,
+      "max_absolute_component_nanostrain": 3.689887276476546e-11,
+      "relative_frobenius": 6.35054016766043e-14,
+      "passed": true
+    },
+    {
+      "receiver": "shallow_above",
+      "splits": [
+        4,
+        4,
+        1
+      ],
+      "reference_frobenius_strain": 6.583571088442309e-07,
+      "absolute_frobenius_strain": 5.140886873189385e-20,
+      "max_absolute_component_nanostrain": 3.5340464490715554e-11,
+      "relative_frobenius": 7.808660078440396e-14,
+      "passed": true
+    },
+    {
+      "receiver": "shallow_above",
+      "splits": [
+        8,
+        8,
+        1
+      ],
+      "reference_frobenius_strain": 6.583571088442309e-07,
+      "absolute_frobenius_strain": 1.0159427838340267e-20,
+      "max_absolute_component_nanostrain": 5.886217238927345e-12,
+      "relative_frobenius": 1.5431484982634273e-14,
+      "passed": true
+    },
+    {
+      "receiver": "shallow_above",
+      "splits": [
+        4,
+        4,
+        2
+      ],
+      "reference_frobenius_strain": 6.583571088442309e-07,
+      "absolute_frobenius_strain": 3.160706335371816e-20,
+      "max_absolute_component_nanostrain": 2.668153783851046e-11,
+      "relative_frobenius": 4.800899531442057e-14,
+      "passed": true
+    },
+    {
+      "receiver": "shallow_above",
+      "splits": [
+        4,
+        4,
+        4
+      ],
+      "reference_frobenius_strain": 6.583571088442309e-07,
+      "absolute_frobenius_strain": 1.3315820349723568e-19,
+      "max_absolute_component_nanostrain": 7.657376366525888e-11,
+      "relative_frobenius": 2.0225832106681372e-13,
+      "passed": true
+    },
+    {
+      "receiver": "lateral_at_reservoir_depth",
+      "splits": [
+        1,
+        1,
+        1
+      ],
+      "reference_frobenius_strain": 1.248381843313915e-06,
+      "absolute_frobenius_strain": 0.0,
+      "max_absolute_component_nanostrain": 0.0,
+      "relative_frobenius": 0.0,
+      "passed": true
+    },
+    {
+      "receiver": "lateral_at_reservoir_depth",
+      "splits": [
+        2,
+        2,
+        1
+      ],
+      "reference_frobenius_strain": 1.248381843313915e-06,
+      "absolute_frobenius_strain": 6.759207361591897e-21,
+      "max_absolute_component_nanostrain": 5.346895479542771e-12,
+      "relative_frobenius": 5.414374934874989e-15,
+      "passed": true
+    },
+    {
+      "receiver": "lateral_at_reservoir_depth",
+      "splits": [
+        4,
+        4,
+        1
+      ],
+      "reference_frobenius_strain": 1.248381843313915e-06,
+      "absolute_frobenius_strain": 3.8033071295884085e-20,
+      "max_absolute_component_nanostrain": 2.353163406590853e-11,
+      "relative_frobenius": 3.0465895911240346e-14,
+      "passed": true
+    },
+    {
+      "receiver": "lateral_at_reservoir_depth",
+      "splits": [
+        8,
+        8,
+        1
+      ],
+      "reference_frobenius_strain": 1.248381843313915e-06,
+      "absolute_frobenius_strain": 6.837623133776014e-20,
+      "max_absolute_component_nanostrain": 4.706326813181706e-11,
+      "relative_frobenius": 5.477188866849486e-14,
+      "passed": true
+    },
+    {
+      "receiver": "lateral_at_reservoir_depth",
+      "splits": [
+        4,
+        4,
+        2
+      ],
+      "reference_frobenius_strain": 1.248381843313915e-06,
+      "absolute_frobenius_strain": 5.597262567303925e-20,
+      "max_absolute_component_nanostrain": 3.8116482626443515e-11,
+      "relative_frobenius": 4.4836142060874656e-14,
+      "passed": true
+    },
+    {
+      "receiver": "lateral_at_reservoir_depth",
+      "splits": [
+        4,
+        4,
+        4
+      ],
+      "reference_frobenius_strain": 1.248381843313915e-06,
+      "absolute_frobenius_strain": 1.6780628210034092e-19,
+      "max_absolute_component_nanostrain": 1.1781698900715284e-10,
+      "relative_frobenius": 1.3441903452783938e-13,
+      "passed": true
+    },
+    {
+      "receiver": "outside_near_corner",
+      "splits": [
+        1,
+        1,
+        1
+      ],
+      "reference_frobenius_strain": 3.198957575763904e-05,
+      "absolute_frobenius_strain": 0.0,
+      "max_absolute_component_nanostrain": 0.0,
+      "relative_frobenius": 0.0,
+      "passed": true
+    },
+    {
+      "receiver": "outside_near_corner",
+      "splits": [
+        2,
+        2,
+        1
+      ],
+      "reference_frobenius_strain": 3.198957575763904e-05,
+      "absolute_frobenius_strain": 1.0863176909312428e-19,
+      "max_absolute_component_nanostrain": 7.284483346386983e-11,
+      "relative_frobenius": 3.3958490076938033e-15,
+      "passed": true
+    },
+    {
+      "receiver": "outside_near_corner",
+      "splits": [
+        4,
+        4,
+        1
+      ],
+      "reference_frobenius_strain": 3.198957575763904e-05,
+      "absolute_frobenius_strain": 1.0835733328557843e-19,
+      "max_absolute_component_nanostrain": 6.776263578034403e-11,
+      "relative_frobenius": 3.3872700940619047e-15,
+      "passed": true
+    },
+    {
+      "receiver": "outside_near_corner",
+      "splits": [
+        8,
+        8,
+        1
+      ],
+      "reference_frobenius_strain": 3.198957575763904e-05,
+      "absolute_frobenius_strain": 8.864757247004487e-20,
+      "max_absolute_component_nanostrain": 5.590417451878382e-11,
+      "relative_frobenius": 2.771139359323201e-15,
+      "passed": true
+    },
+    {
+      "receiver": "outside_near_corner",
+      "splits": [
+        4,
+        4,
+        2
+      ],
+      "reference_frobenius_strain": 3.198957575763904e-05,
+      "absolute_frobenius_strain": 9.966954304583324e-20,
+      "max_absolute_component_nanostrain": 4.743384504624082e-11,
+      "relative_frobenius": 3.115688179204201e-15,
+      "passed": true
+    },
+    {
+      "receiver": "outside_near_corner",
+      "splits": [
+        4,
+        4,
+        4
+      ],
+      "reference_frobenius_strain": 3.198957575763904e-05,
+      "absolute_frobenius_strain": 1.4620092930885375e-19,
+      "max_absolute_component_nanostrain": 7.623296525288703e-11,
+      "relative_frobenius": 4.570267840264849e-15,
+      "passed": true
+    }
+  ],
+  "displacement_gradient": [
+    {
+      "receiver": "surface_above",
+      "reference_frobenius_strain": 7.314334709235541e-07,
+      "steps": [
+        {
+          "step_m": 1.0,
+          "relative_frobenius": 2.1373776364005646e-05,
+          "absolute_frobenius_strain": 1.563349543266847e-11,
+          "max_absolute_component_nanostrain": 0.014366200727452668
+        },
+        {
+          "step_m": 0.3,
+          "relative_frobenius": 1.9312216184900108e-06,
+          "absolute_frobenius_strain": 1.4125601315347523e-12,
+          "max_absolute_component_nanostrain": 0.00129702595218277
+        },
+        {
+          "step_m": 0.1,
+          "relative_frobenius": 2.1500201642759866e-07,
+          "absolute_frobenius_strain": 1.5725967113120147e-13,
+          "max_absolute_component_nanostrain": 0.00014374076640648927
+        },
+        {
+          "step_m": 0.03,
+          "relative_frobenius": 2.0633504572626405e-08,
+          "absolute_frobenius_strain": 1.5092035866873157e-14,
+          "max_absolute_component_nanostrain": 1.2467374347918686e-05
+        },
+        {
+          "step_m": 0.01,
+          "relative_frobenius": 4.5704939495491505e-08,
+          "absolute_frobenius_strain": 3.3430122533538386e-14,
+          "max_absolute_component_nanostrain": 2.1613909121677433e-05
+        },
+        {
+          "step_m": 0.003,
+          "relative_frobenius": 1.2882829432803109e-07,
+          "absolute_frobenius_strain": 9.422932647351299e-14,
+          "max_absolute_component_nanostrain": 5.916751011141563e-05
+        }
+      ],
+      "best_step_m": 0.03,
+      "best_relative_frobenius": 2.0633504572626405e-08,
+      "passed": true
+    },
+    {
+      "receiver": "shallow_above",
+      "reference_frobenius_strain": 6.583571088442309e-07,
+      "steps": [
+        {
+          "step_m": 1.0,
+          "relative_frobenius": 1.0933983977794484e-05,
+          "absolute_frobenius_strain": 7.19846607976992e-12,
+          "max_absolute_component_nanostrain": 0.005993127391936733
+        },
+        {
+          "step_m": 0.3,
+          "relative_frobenius": 9.842318432513268e-07,
+          "absolute_frobenius_strain": 6.479760307553718e-13,
+          "max_absolute_component_nanostrain": 0.0005393705158715674
+        },
+        {
+          "step_m": 0.1,
+          "relative_frobenius": 1.0844577894843712e-07,
+          "absolute_frobenius_strain": 7.139604949485362e-14,
+          "max_absolute_component_nanostrain": 5.998474287786853e-05
+        },
+        {
+          "step_m": 0.03,
+          "relative_frobenius": 1.1188448229711096e-08,
+          "absolute_frobenius_strain": 7.365994428965951e-15,
+          "max_absolute_component_nanostrain": 5.779693899024611e-06
+        },
+        {
+          "step_m": 0.01,
+          "relative_frobenius": 1.5034396550054694e-08,
+          "absolute_frobenius_strain": 9.898001845911688e-15,
+          "max_absolute_component_nanostrain": 5.6833892307720025e-06
+        },
+        {
+          "step_m": 0.003,
+          "relative_frobenius": 4.984798759745698e-08,
+          "absolute_frobenius_strain": 3.281777699636486e-14,
+          "max_absolute_component_nanostrain": 1.98322724248232e-05
+        }
+      ],
+      "best_step_m": 0.03,
+      "best_relative_frobenius": 1.1188448229711096e-08,
+      "passed": true
+    },
+    {
+      "receiver": "lateral_at_reservoir_depth",
+      "reference_frobenius_strain": 1.248381843313915e-06,
+      "steps": [
+        {
+          "step_m": 1.0,
+          "relative_frobenius": 1.1234517301981297e-05,
+          "absolute_frobenius_strain": 1.402496741818948e-11,
+          "max_absolute_component_nanostrain": 0.011578872544485946
+        },
+        {
+          "step_m": 0.3,
+          "relative_frobenius": 1.0112703524689771e-06,
+          "absolute_frobenius_strain": 1.262451546703934e-12,
+          "max_absolute_component_nanostrain": 0.0010422080673648253
+        },
+        {
+          "step_m": 0.1,
+          "relative_frobenius": 1.1219557828109172e-07,
+          "absolute_frobenius_strain": 1.4006292282621992e-13,
+          "max_absolute_component_nanostrain": 0.00011572559806241649
+        },
+        {
+          "step_m": 0.03,
+          "relative_frobenius": 1.0406411204672738e-08,
+          "absolute_frobenius_strain": 1.2991174801971931e-14,
+          "max_absolute_component_nanostrain": 9.447041575835161e-06
+        },
+        {
+          "step_m": 0.01,
+          "relative_frobenius": 8.706027477285965e-09,
+          "absolute_frobenius_strain": 1.0868446630035847e-14,
+          "max_absolute_component_nanostrain": 9.630384451306755e-06
+        },
+        {
+          "step_m": 0.003,
+          "relative_frobenius": 4.5301485027409777e-08,
+          "absolute_frobenius_strain": 5.6553551383375533e-14,
+          "max_absolute_component_nanostrain": 2.504619941168274e-05
+        }
+      ],
+      "best_step_m": 0.01,
+      "best_relative_frobenius": 8.706027477285965e-09,
+      "passed": true
+    },
+    {
+      "receiver": "outside_near_corner",
+      "reference_frobenius_strain": 3.198957575763904e-05,
+      "steps": [
+        {
+          "step_m": 1.0,
+          "relative_frobenius": 0.0009263109910273694,
+          "absolute_frobenius_strain": 2.963229562260373e-08,
+          "max_absolute_component_nanostrain": 17.15418664424231
+        },
+        {
+          "step_m": 0.3,
+          "relative_frobenius": 8.341074372553836e-05,
+          "absolute_frobenius_strain": 2.668274305409125e-09,
+          "max_absolute_component_nanostrain": 1.5448561977533795
+        },
+        {
+          "step_m": 0.1,
+          "relative_frobenius": 9.268158333168301e-06,
+          "absolute_frobenius_strain": 2.9648445313268096e-10,
+          "max_absolute_component_nanostrain": 0.17165216914876524
+        },
+        {
+          "step_m": 0.03,
+          "relative_frobenius": 8.346332488752688e-07,
+          "absolute_frobenius_strain": 2.6699563544739814e-11,
+          "max_absolute_component_nanostrain": 0.015440869646290175
+        },
+        {
+          "step_m": 0.01,
+          "relative_frobenius": 9.16081216138722e-08,
+          "absolute_frobenius_strain": 2.930504946381975e-12,
+          "max_absolute_component_nanostrain": 0.001764994616626004
+        },
+        {
+          "step_m": 0.003,
+          "relative_frobenius": 2.1437352106011184e-08,
+          "absolute_frobenius_strain": 6.857717992384276e-13,
+          "max_absolute_component_nanostrain": 0.0003591710974048135
+        }
+      ],
+      "best_step_m": 0.003,
+      "best_relative_frobenius": 2.1437352106011184e-08,
+      "passed": true
+    }
+  ],
+  "free_surface_traction": [
+    {
+      "receiver_m": [
+        83.0,
+        -71.0,
+        0.0
+      ],
+      "traction_pa": [
+        0.0,
+        0.0,
+        -1.7678303265711293e-11
+      ],
+      "traction_norm_pa": 1.7678303265711293e-11,
+      "local_stress_frobenius_pa": 1762.2608868422876,
+      "relative_to_local_stress": 1.0031603945649734e-14,
+      "relative_to_alpha_pressure": 2.2097879082139115e-17,
+      "passed": true
+    },
+    {
+      "receiver_m": [
+        367.0,
+        89.0,
+        0.0
+      ],
+      "traction_pa": [
+        0.0,
+        0.0,
+        -3.552713678800501e-12
+      ],
+      "traction_norm_pa": 3.552713678800501e-12,
+      "local_stress_frobenius_pa": 657.3546671438442,
+      "relative_to_local_stress": 5.404561428363734e-15,
+      "relative_to_alpha_pressure": 4.440892098500626e-18,
+      "passed": true
+    },
+    {
+      "receiver_m": [
+        -222.7,
+        318.1,
+        0.0
+      ],
+      "traction_pa": [
+        0.0,
+        0.0,
+        8.895995051716454e-12
+      ],
+      "traction_norm_pa": 8.895995051716454e-12,
+      "local_stress_frobenius_pa": 724.0415581348152,
+      "relative_to_local_stress": 1.228658072422417e-14,
+      "relative_to_alpha_pressure": 1.1119993814645568e-17,
+      "passed": true
+    }
+  ],
+  "summary": {
+    "max_tiling_relative_frobenius": 2.7415776022287415e-13,
+    "worst_receiver_best_fd_relative_frobenius": 2.1437352106011184e-08,
+    "max_surface_traction_pa": 1.7678303265711293e-11,
+    "max_surface_traction_relative_to_local_stress": 1.228658072422417e-14
+  },
+  "all_passed": true
+}

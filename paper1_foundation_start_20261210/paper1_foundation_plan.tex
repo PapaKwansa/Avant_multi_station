@@ -1,0 +1,161 @@
+% Input-ready proposal section. Requires the main document's amsmath and biblatex setup.
+% Use your maintained bibliography entries Murdoch2023 and WangenHalvorsen2020.
+% Insert in place of the intended Paper 1 section; do not compile this fragment alone.
+
+\section{Paper 1: Reliable Interpretation of Shallow Strain Under Transient Reservoir Pressure Loading}
+\label{sec:paper1_foundation}
+
+\subsection{Purpose and scientific question}
+
+This study will develop and evaluate a reproducible semi-analytical framework
+for interpreting shallow multicomponent strain associated with reservoir
+pressurization. It will demonstrate the information supplied by selected
+observations, explain the assumptions supporting the interpretation, and
+establish when a simplified pressure-loading representation is adequate for
+the intended inference. The central question is: under what conditions can
+an efficient pressure--strain framework provide reliable estimates of selected
+source properties, and which observations help identify the need for a more
+detailed pressure representation?
+
+The study builds on previous demonstrations of shallow-strain reservoir
+interpretation, including analytical models with prescribed uniform pressure
+and numerical models that calculate reservoir pressure
+\parencite{Murdoch2023}. Analytical treatment of spatial pressure distributions
+also has established precedents \parencite{WangenHalvorsen2020}. The proposed
+contribution will therefore be established through controlled interpretation
+experiments, physical explanation, and reproducible applicability guidance.
+
+\subsection{Objectives}
+
+\begin{enumerate}
+    \item Establish the accuracy and consistency of the forward calculation
+    within its stated hydraulic, mechanical, and observation assumptions.
+    \item Demonstrate recovery of selected source quantities and assess
+    predictions at observations excluded from fitting.
+    \item Determine when replacing distributed pressure by a defined uniform
+    load preserves the intended inference, and explain consequential differences.
+    \item Evaluate whether a feasible monitoring arrangement helps obtain
+    reliable estimates and recognize an inadequate loading assumption.
+\end{enumerate}
+
+\subsection{Forward framework and scope}
+
+The initial framework combines transient confined-flow calculations with
+analytical finite-cuboid strain responses. For a fixed geometry, elastic
+setting, and observation definition, the predicted strain vector is
+\begin{equation}
+    \boldsymbol d_{\varepsilon}(t)
+    = \boldsymbol G\,\boldsymbol{\Delta p}(t),
+    \label{eq:paper1_pressure_strain}
+\end{equation}
+where the columns of $\boldsymbol G$ represent the finite-source strain
+responses per unit pressure change. The tile pressure vector is related to
+the hydraulic-grid vector by
+$\boldsymbol{\Delta p}=\boldsymbol T\boldsymbol{\Delta p}_h$,
+where $\boldsymbol T$ is the specified transfer operator.
+The pressure calculation, its transfer
+to mechanical tiles, and the observation operator will be specified separately.
+Pressure change, coordinates, strain components, and units will be defined
+relative to explicit reference states and coordinate conventions.
+
+The initial implementation passes pressure to mechanics without solving
+general deformation feedback into flow. Its storage closure and supported
+exterior observation domain will be stated explicitly. Comparisons involving
+full mechanical feedback will be treated separately when needed to assess the
+scope of a conclusion. Hydraulic and mechanical thicknesses, source geometry,
+and physical versus computational boundaries will be kept consistent for
+matched comparisons.
+
+\subsection{Three reproducible demonstrations}
+
+\paragraph{Prescribed-pressure mechanical benchmark.}
+A uniformly pressurized cuboid will be used to compare the parent-source
+response, the summed response of uniformly loaded subdivisions, and a matched
+independent numerical mechanical calculation. Displacement-to-strain
+consistency, tensor conventions, surface traction, mesh refinement, and
+numerical-domain effects will be evaluated as appropriate. The numerical
+comparison will use the same pressure-induced stress, geometry, and elastic
+setting. This benchmark isolates the mechanical response from hydraulic
+evolution.
+
+\paragraph{Transient pressure-to-strain demonstration.}
+A homogeneous confined-flow example will represent injection followed by
+recovery. Conservation, time and spatial refinement, load-switch timing,
+and pressure transfer will be assessed. Pressure maps and strain histories
+will explain how an evolving pressure field produces the observed response.
+The regional mean-and-gradient reconstruction will be compared with
+conservative tile averages and refinement evidence before its effect on
+inversion is interpreted.
+
+\paragraph{Limited inverse interpretation.}
+The initial recovery experiment will estimate one lateral source dimension
+and one conditional mechanical response amplitude while other selected
+quantities are fixed. Synthetic observations with known parameters will
+first be interpreted with the matching model. Parameter trade-offs,
+uncertainty, and observations excluded from fitting will be examined before
+testing the simplified-loading model. Deterministic multistart fitting will
+precede selected Bayesian calculations. Repeated error realizations will
+support claims about systematic parameter error or interval coverage.
+
+Using pressure observations as a prescribed mechanical load will be described
+as a conditional strain interpretation. Where joint inference is performed,
+both pressure and strain observations, their prediction operators, and their
+error assumptions will appear explicitly in the likelihood. If a fitted
+material modulus affects the chosen storage coefficient, that dependence
+will be updated consistently in both parts of the forward model.
+
+\subsection{Controlled loading comparison}
+
+For each candidate source, the uniform pressure change will be defined from
+the distributed pressure by
+\begin{equation}
+    \overline{\Delta p}(t)
+    = \frac{\sum_j V_j\Delta p_j(t)}{\sum_j V_j}.
+    \label{eq:paper1_volume_mean}
+\end{equation}
+The distributed and uniform loads will be applied to the same mechanical
+kernel. This preserves the volume integral of pressure change for the
+specified source; it does not generally imply equal injected fluid volume.
+The main comparison will hold the hydraulic formulation, storage, forcing,
+and observation definitions consistent. A prescribed empirical pressure
+history will be treated as a separate comparison because it changes temporal
+as well as spatial assumptions.
+
+When pressure observations are included in the loading-only comparison,
+both interpretations will use the same hydraulic prediction operator at
+monitoring locations. Their difference will be the pressure representation
+passed to mechanics. Geometry-dependent pressure calculations, mappings,
+volumes, and mechanical kernels will be recomputed when required during
+inversion.
+
+\subsection{Monitoring, applicability, and interpretation}
+
+The reference monitoring arrangement and the existing arrangement selected
+through optimal experimental design will be evaluated at comparable
+measurement capability and cost. Their performance will be assessed on
+conditions excluded from design selection. Each competing loading model
+will be allowed to fit its parameters before model distinguishability is
+assessed.
+
+A bounded applicability study will begin with a hydraulic diffusion-time
+ratio and a source--receiver geometry ratio, with observation errors and
+remaining assumptions reported explicitly. Outcomes will distinguish
+adequate simplification, detectable inadequacy, acceptable calibration with
+known synthetic parameter error, failed independent prediction, and
+insufficient information under the matching model. Conclusions will follow
+the observed evidence rather than presuppose that either loading
+representation is uniformly preferable.
+
+\subsection{Expected contribution and reusable outputs}
+
+The intended scientific contribution is an explanation of how pressure
+representation and observation sensitivity govern the reliability of
+selected reservoir interpretations. The intended engineering contribution
+is a tested procedure for applying an efficient approximation and identifying
+when additional pressure detail or observations are needed.
+
+The release will include the three documented examples, input and observation
+definitions, verification evidence, figure-generation scripts, source and
+configuration versions, and measured computational requirements. These
+outputs will provide a reproducible foundation for the subsequent studies
+of parameter recoverability, monitoring design, and accelerated inference.
