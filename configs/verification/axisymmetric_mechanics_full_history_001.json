@@ -1,0 +1,903 @@
+{
+  "case_id": "axisymmetric_mechanics_full_history_001",
+  "case_dir": "datasets/comsol/axisymmetric_theis_001",
+  "field_time_unit": "h",
+  "expected_kernel_git_blob": "72abc30ad6ec9af972090592b04e2ab6373e132e",
+  "geometry": {
+    "well_radius_m": 0.75,
+    "outer_radius_m": 5000.0,
+    "top_z_m": -525.0,
+    "bottom_z_m": -530.0
+  },
+  "mechanics": {
+    "E_pa": 8000000000.0,
+    "nu": 0.25,
+    "alpha": 0.9
+  },
+  "hydraulics": {
+    "surface_pressure_pa": 101325.0,
+    "rho_kg_m3": 1000.0,
+    "g_m_s2": 9.81
+  },
+  "receivers": {
+    "labels": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S05",
+      "S06",
+      "S07",
+      "S08"
+    ],
+    "radii_m": [
+      352.239975,
+      606.864894,
+      570.692562,
+      144.810221,
+      242.260191,
+      399.809955,
+      193.54586,
+      158.776573
+    ],
+    "depths_m": [
+      30.0,
+      30.0,
+      30.0,
+      30.0,
+      30.0,
+      30.0,
+      30.0,
+      30.0
+    ],
+    "label_origin": "Benchmark receiver order from prior verified station mapping, not field-installation IDs"
+  },
+  "mapping": {
+    "min_edge_m": 25.0,
+    "growth": 0.25,
+    "core_edge_m": 0.25,
+    "outer_edge_m": 300.0,
+    "xy_order": 4,
+    "z_order": 3,
+    "z_layers": 1,
+    "meridian_deg": 17.0
+  },
+  "diagnostic_core_cutoff_m": 10.0,
+  "states": [
+    {
+      "phase": "injection",
+      "time_h": 0.0
+    },
+    {
+      "phase": "injection",
+      "time_h": 0.001
+    },
+    {
+      "phase": "injection",
+      "time_h": 0.005
+    },
+    {
+      "phase": "injection",
+      "time_h": 0.01
+    },
+    {
+      "phase": "injection",
+      "time_h": 0.02
+    },
+    {
+      "phase": "injection",
+      "time_h": 0.05
+    },
+    {
+      "phase": "injection",
+      "time_h": 0.1
+    },
+    {
+      "phase": "injection",
+      "time_h": 0.2
+    },
+    {
+      "phase": "injection",
+      "time_h": 0.5
+    },
+    {
+      "phase": "injection",
+      "time_h": 1.0
+    },
+    {
+      "phase": "injection",
+      "time_h": 1.5
+    },
+    {
+      "phase": "injection",
+      "time_h": 2.0
+    },
+    {
+      "phase": "injection",
+      "time_h": 2.5
+    },
+    {
+      "phase": "injection",
+      "time_h": 3.0
+    },
+    {
+      "phase": "injection",
+      "time_h": 3.5
+    },
+    {
+      "phase": "injection",
+      "time_h": 4.0
+    },
+    {
+      "phase": "injection",
+      "time_h": 4.5
+    },
+    {
+      "phase": "injection",
+      "time_h": 5.0
+    },
+    {
+      "phase": "injection",
+      "time_h": 5.5
+    },
+    {
+      "phase": "injection",
+      "time_h": 6.0
+    },
+    {
+      "phase": "injection",
+      "time_h": 6.5
+    },
+    {
+      "phase": "injection",
+      "time_h": 7.0
+    },
+    {
+      "phase": "injection",
+      "time_h": 7.5
+    },
+    {
+      "phase": "injection",
+      "time_h": 8.0
+    },
+    {
+      "phase": "injection",
+      "time_h": 8.5
+    },
+    {
+      "phase": "injection",
+      "time_h": 9.0
+    },
+    {
+      "phase": "injection",
+      "time_h": 9.5
+    },
+    {
+      "phase": "injection",
+      "time_h": 10.0
+    },
+    {
+      "phase": "injection",
+      "time_h": 10.5
+    },
+    {
+      "phase": "injection",
+      "time_h": 11.0
+    },
+    {
+      "phase": "injection",
+      "time_h": 11.5
+    },
+    {
+      "phase": "injection",
+      "time_h": 12.0
+    },
+    {
+      "phase": "injection",
+      "time_h": 12.5
+    },
+    {
+      "phase": "injection",
+      "time_h": 13.0
+    },
+    {
+      "phase": "injection",
+      "time_h": 13.5
+    },
+    {
+      "phase": "injection",
+      "time_h": 14.0
+    },
+    {
+      "phase": "injection",
+      "time_h": 14.5
+    },
+    {
+      "phase": "injection",
+      "time_h": 15.0
+    },
+    {
+      "phase": "injection",
+      "time_h": 15.5
+    },
+    {
+      "phase": "injection",
+      "time_h": 16.0
+    },
+    {
+      "phase": "injection",
+      "time_h": 16.5
+    },
+    {
+      "phase": "injection",
+      "time_h": 17.0
+    },
+    {
+      "phase": "injection",
+      "time_h": 17.5
+    },
+    {
+      "phase": "injection",
+      "time_h": 18.0
+    },
+    {
+      "phase": "injection",
+      "time_h": 18.5
+    },
+    {
+      "phase": "injection",
+      "time_h": 19.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 19.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 19.001
+    },
+    {
+      "phase": "recovery",
+      "time_h": 19.005
+    },
+    {
+      "phase": "recovery",
+      "time_h": 19.01
+    },
+    {
+      "phase": "recovery",
+      "time_h": 19.02
+    },
+    {
+      "phase": "recovery",
+      "time_h": 19.05
+    },
+    {
+      "phase": "recovery",
+      "time_h": 19.1
+    },
+    {
+      "phase": "recovery",
+      "time_h": 19.25
+    },
+    {
+      "phase": "recovery",
+      "time_h": 19.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 20.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 20.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 21.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 21.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 22.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 22.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 23.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 23.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 24.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 24.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 25.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 25.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 26.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 26.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 27.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 27.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 28.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 28.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 29.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 29.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 30.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 30.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 31.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 31.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 32.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 32.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 33.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 33.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 34.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 34.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 35.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 35.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 36.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 36.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 37.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 37.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 38.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 38.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 39.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 39.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 40.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 40.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 41.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 41.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 42.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 42.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 43.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 43.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 44.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 44.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 45.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 45.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 46.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 46.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 47.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 47.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 48.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 48.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 49.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 49.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 50.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 50.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 51.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 51.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 52.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 52.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 53.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 53.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 54.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 54.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 55.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 55.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 56.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 56.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 57.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 57.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 58.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 58.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 59.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 59.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 60.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 60.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 61.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 61.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 62.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 62.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 63.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 63.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 64.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 64.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 65.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 65.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 66.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 66.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 67.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 67.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 68.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 68.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 69.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 69.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 70.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 70.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 71.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 71.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 72.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 72.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 73.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 73.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 74.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 74.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 75.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 75.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 76.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 76.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 77.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 77.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 78.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 78.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 79.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 79.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 80.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 80.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 81.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 81.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 82.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 82.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 83.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 83.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 84.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 84.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 85.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 85.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 86.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 86.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 87.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 87.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 88.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 88.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 89.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 89.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 90.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 90.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 91.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 91.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 92.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 92.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 93.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 93.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 94.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 94.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 95.0
+    },
+    {
+      "phase": "recovery",
+      "time_h": 95.5
+    },
+    {
+      "phase": "recovery",
+      "time_h": 96.0
+    }
+  ],
+  "scope": "Full saved-history, fixed-parameter ZZ diagnostic; current finer tiling is NOT assumed converged; no inversion or all-component verification",
+  "parameter_origin": "Agreed benchmark model setup; CSV files do not independently establish physical-property assignments",
+  "initialization_policy": "Keep raw t=0 and both t=19 states separately. No pressure/strain baseline reset or fitted scale."
+}

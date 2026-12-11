@@ -1,0 +1,30 @@
+{
+  "case_id": "axisymmetric_mechanics_001",
+  "case_dir": "datasets/comsol/axisymmetric_theis_001",
+  "field_time_unit": "h",
+  "expected_kernel_git_blob": "72abc30ad6ec9af972090592b04e2ab6373e132e",
+  "geometry": {"well_radius_m": 0.75, "outer_radius_m": 5000.0, "top_z_m": -525.0, "bottom_z_m": -530.0},
+  "mechanics": {"E_pa": 8000000000.0, "nu": 0.25, "alpha": 0.9},
+  "hydraulics": {"surface_pressure_pa": 101325.0, "rho_kg_m3": 1000.0, "g_m_s2": 9.81},
+  "receivers": {
+    "labels": ["S01", "S02", "S03", "S04", "S05", "S06", "S07", "S08"],
+    "radii_m": [352.239975, 606.864894, 570.692562, 144.810221, 242.260191, 399.809955, 193.545860, 158.776573],
+    "depths_m": [30.0,30.0,30.0,30.0,30.0,30.0,30.0,30.0],
+    "label_origin": "Benchmark receiver order from prior verified station mapping, not field-installation IDs"
+  },
+  "mapping": {"min_edge_m": 100.0, "growth": 0.5, "core_edge_m": 0.25, "outer_edge_m": 300.0, "xy_order": 4, "z_order": 3, "z_layers": 1, "meridian_deg": 17.0},
+  "diagnostic_core_cutoff_m": 10.0,
+  "states": [
+    {"phase": "injection", "time_h": 0.0},
+    {"phase": "injection", "time_h": 1.0},
+    {"phase": "injection", "time_h": 19.0},
+    {"phase": "recovery", "time_h": 19.0},
+    {"phase": "recovery", "time_h": 19.5},
+    {"phase": "recovery", "time_h": 24.0},
+    {"phase": "recovery", "time_h": 48.0},
+    {"phase": "recovery", "time_h": 96.0}
+  ],
+  "scope": "One-way homogeneous mechanical ZZ pilot; not M1 FV, field validation, inversion, or nine-parameter recovery",
+  "parameter_origin": "Agreed benchmark model setup; CSV files do not independently establish physical-property assignments",
+  "initialization_policy": "Keep raw t=0 and both t=19 states separately. No pressure/strain baseline reset or fitted scale."
+}
